@@ -1,0 +1,12 @@
+{
+    "app_name": "Build a CRM application",
+    "frontend": "React",
+    "backend": "FastAPI",
+    "database": "SQLite",
+    "features": [
+        "Authentication",
+        "Dashboard",
+        "CRUD Operations",
+        "Analytics"
+    ]
+}

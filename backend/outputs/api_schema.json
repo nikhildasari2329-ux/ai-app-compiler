@@ -1,0 +1,20 @@
+{
+    "endpoints": [
+        {
+            "method": "POST",
+            "path": "/login"
+        },
+        {
+            "method": "GET",
+            "path": "/customers"
+        },
+        {
+            "method": "POST",
+            "path": "/customers"
+        },
+        {
+            "method": "GET",
+            "path": "/reports"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "pages": [
+        {
+            "name": "Login",
+            "path": "/login"
+        },
+        {
+            "name": "Dashboard",
+            "path": "/dashboard"
+        },
+        {
+            "name": "Customers",
+            "path": "/customers"
+        },
+        {
+            "name": "Reports",
+            "path": "/reports"
+        }
+    ]
+}
